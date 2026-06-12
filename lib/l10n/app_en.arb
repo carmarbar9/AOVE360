@@ -1,0 +1,652 @@
+{
+  "@@locale": "en",
+  "appTitle": "AOVE360",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm password",
+  "newPassword": "New password",
+  "forgotPasswordQuestion": "Forgot your password? ",
+  "tapHere": "Tap here",
+  "continueWithGoogle": "Continue with Google",
+  "login": "Log in",
+  "noAccountQuestion": "Don't have an account? ",
+  "registerCta": "Sign up!",
+  "register": "Sign up",
+  "alreadyHaveAccountQuestion": "Already have an account? ",
+  "loginCta": "Log in!",
+  "changePassword": "Change your password",
+  "backToLogin": "Back to login",
+  "update": "Update",
+  "verificationEmailSent": "We sent you a verification email.",
+  "verificationInstructions": "Check your email and confirm your account before logging in.",
+  "verificationResendHelp": "If you did not receive it, you can request a new email.",
+  "resendIn": "Resend in {seconds}s",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "resendEmail": "Resend email",
+  "navHome": "Home",
+  "navShop": "Shop",
+  "navChatbot": "Chatbot",
+  "navAcademy": "Academy",
+  "navProfile": "Profile",
+  "profileOf": "Profile of",
+  "navDashboard": "Dashboard",
+  "map": "Map",
+  "recipes": "Recipes",
+  "story": "Story",
+  "awards": "Awards",
+  "loading": "Loading",
+  "image": "Image",
+  "video": "Video",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "delete": "Delete",
+  "save": "Save",
+  "retry": "Retry",
+  "add": "Add",
+  "edit": "Edit",
+  "select": "Select",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "lightTheme": "Light",
+  "darkTheme": "Dark",
+  "spanish": "Spanish",
+  "english": "English",
+  "logout": "Log out",
+  "logoutSubtitle": "Sign out of your account",
+  "changeLanguage": "Change language",
+  "changeTheme": "Change theme",
+  "openSettings": "Open settings",
+  "currentPoints": "Current points",
+  "discountBonuses": "10% bonuses",
+  "availableBonusMessage": "You have {count} 10% bonus(es) available for your next purchase.",
+  "@availableBonusMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "missingPointsBonusMessage": "You need {count} more points to get a 10% bonus.",
+  "@missingPointsBonusMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fullName": "Full name",
+  "address": "Address",
+  "city": "City",
+  "postalCodeShort": "ZIP",
+  "province": "Province",
+  "country": "Country",
+  "phone": "Phone",
+  "notes": "Notes",
+  "subtotal": "Subtotal",
+  "shipping": "Shipping",
+  "free": "Free",
+  "points": "Points",
+  "pointsValue": "{points} pts",
+  "@pointsValue": {
+    "placeholders": {
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "total": "Total",
+  "bonusPercent": "{percent}% bonus",
+  "@bonusPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "useBonusPercent": "Use {percent}% bonus",
+  "@useBonusPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "notApplicable": "Not applicable",
+  "products": "Products",
+  "experiences": "Experiences",
+  "selectExperience": "Select experience",
+  "available": "Available",
+  "soldOut": "Sold out",
+  "simple": "Simple",
+  "configurable": "Configurable",
+  "name": "Name",
+  "description": "Description",
+  "price": "Price",
+  "title": "Title",
+  "year": "Year",
+  "selectProductImage": "Select product image",
+  "selectRecipeImage": "Select recipe image",
+  "recipeImage": "Recipe image",
+  "currentImage": "Current image",
+  "noImage": "No image",
+  "readSelectedImageError": "Could not read the selected image",
+  "selectImageError": "Could not select the image",
+  "recipeImageRequired": "Select an image for the recipe",
+  "requiredTitle": "Enter the title",
+  "requiredDescription": "Enter the description",
+  "requiredContent": "Enter the content",
+  "requiredOilRecommendation": "Enter the recommendation",
+  "requiredIngredients": "Enter ingredients",
+  "requiredPreparation": "Enter the preparation",
+  "awardImage": "Award image",
+  "award": "Award",
+  "awardedProduct": "Product",
+  "productImage": "Product image",
+  "galleryEmpty": "Gallery has no content",
+  "galleryAdminMessage": "Add images or videos to show the brand story.",
+  "galleryClientMessage": "Brand images and videos will appear here.",
+  "emptyRecipesTitle": "No recipes published",
+  "emptyRecipesAdminMessage": "Add the first recipe to show it in the academy.",
+  "emptyRecipesClientMessage": "Recipes with EVOO will appear here.",
+  "newRecipe": "New recipe",
+  "editRecipe": "Edit recipe",
+  "deleteRecipe": "Delete recipe",
+  "deleteRecipeMessage": "This action will delete the selected recipe.",
+  "recipeCreated": "Recipe created",
+  "recipeUpdated": "Recipe updated",
+  "recipeDeleted": "Recipe deleted",
+  "oilRecommendation": "Oil recommendation",
+  "ingredients": "Ingredients",
+  "ingredientsHint": "One ingredient per line or separated by commas",
+  "preparation": "Preparation",
+  "preparationHint": "One step per line",
+  "oilPairing": "EVOO pairing",
+  "ingredientStepCount": "{ingredientCount} ingredients - {stepCount} steps",
+  "@ingredientStepCount": {
+    "placeholders": {
+      "ingredientCount": {
+        "type": "int"
+      },
+      "stepCount": {
+        "type": "int"
+      }
+    }
+  },
+  "previous": "Previous",
+  "next": "Next",
+  "academyMapStepCount": "Step {current} of {total}",
+  "@academyMapStepCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "academyMapTruckTitle": "Scale",
+  "academyMapTruckDescription": "The truck is weighed on arrival to record the kilos of olives in each batch. This starts traceability and makes it possible to compare fruit received with oil obtained.",
+  "academyMapReceptionTitle": "Reception intake",
+  "academyMapReceptionDescription": "After weighing, the olives are unloaded at the reception intake. Processing them quickly helps prevent fermentation, heating, and sensory defects in the oil.",
+  "academyMapCleaningTitle": "Washer",
+  "academyMapCleaningDescription": "The washer and cleaning system remove leaves, branches, soil, stones, and other materials. This protects the equipment and prevents impurities from affecting EVOO flavor or cleanliness.",
+  "academyMapHopperTitle": "Hoppers",
+  "academyMapHopperDescription": "The conveyor carries clean olives to the hoppers, which regulate their entry into the mill. A continuous flow avoids stops, accumulation, and unnecessary waiting time.",
+  "academyMapMillingTitle": "Mill",
+  "academyMapMillingDescription": "The mill breaks pulp, skin, and pit to release oil held inside the olive cells. The goal is to obtain a uniform paste without overheating it.",
+  "academyMapBeatingTitle": "Malaxers",
+  "academyMapBeatingDescription": "In the malaxers, the paste is slowly mixed so tiny oil droplets join into larger ones. Time, temperature, and oxygen exposure strongly influence aroma, yield, and quality.",
+  "academyMapExtractionTitle": "Decanter",
+  "academyMapExtractionDescription": "The decanter uses horizontal centrifugation to separate phases by density: oil, vegetation water, and pomace made of pit and pulp. It is the core of mechanical extraction.",
+  "academyMapCentrifugeTitle": "Vertical centrifuge",
+  "academyMapCentrifugeDescription": "The vertical centrifuge polishes the oil coming from the decanter by removing water and fine solid particles. This improves stability before storage.",
+  "academyMapCellarTitle": "Cellar",
+  "academyMapCellarDescription": "In the cellar, the oil is kept in closed tanks protected from light, oxygen, and sudden temperature changes. Good storage helps preserve aroma, color, and shelf life.",
+  "academyMapLaboratoryTitle": "Laboratory",
+  "academyMapLaboratoryDescription": "The laboratory checks samples to monitor basic quality parameters and detect possible deviations. These controls help decide classification, storage, and destination.",
+  "academyMapBottlingTitle": "Bottling room",
+  "academyMapBottlingDescription": "In the bottling room, the oil is packed into bottles, tins, or cases. Packaging protects it from light and oxygen, two factors that accelerate quality loss.",
+  "academyMapDispatchTitle": "Warehouse",
+  "academyMapDispatchDescription": "The finished product is stored by format and batch until orders are prepared. This stage preserves traceability and helps EVOO reach customers in good condition.",
+  "newAward": "New award",
+  "editAward": "Edit award",
+  "deleteAward": "Delete award",
+  "deleteAwardMessage": "This action will delete the selected award.",
+  "emptyAwardsTitle": "No awards published",
+  "emptyAwardsAdminMessage": "Add the first recognition to show it on Home.",
+  "viewAwardImage": "View award image",
+  "viewAwardProductImage": "View awarded product image",
+  "newProduct": "New product",
+  "editProduct": "Edit product",
+  "deleteProduct": "Delete product",
+  "productCreated": "Product created",
+  "productType": "Product type",
+  "type": "Type",
+  "productStatus": "Product status",
+  "status": "Status",
+  "customization": "Customization",
+  "unitsToChoose": "Units to choose",
+  "unitsCount": "{count} units",
+  "@unitsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyCartTitle": "Empty cart",
+  "cartTitle": "Cart ({count})",
+  "@cartTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyCartMessage": "Add products to prepare the order.",
+  "openCart": "Open cart",
+  "finishOrder": "Finish order",
+  "confirmOrder": "Confirm order",
+  "shippingData": "Shipping details",
+  "totalToPay": "Total to pay",
+  "paymentGatewayError": "Could not open the payment gateway",
+  "unavailable": "Unavailable",
+  "newExperience": "New experience",
+  "editExperience": "Edit experience",
+  "deleteExperience": "Delete experience",
+  "experienceCreated": "Experience created",
+  "experienceUpdated": "Experience updated",
+  "experienceDeleted": "Experience deleted",
+  "deleteExperienceMessage": "This will delete the experience, its images, and its dates. Existing reservations will remain in the history.",
+  "book": "Book",
+  "emptyExperiencesTitle": "No experiences",
+  "emptyExperiencesAdminMessage": "Add the first guided tour to show it here.",
+  "experiencesComingSoonTitle": "Experiences coming soon",
+  "experiencesComingSoonMessage": "Tasting and tour reservations will appear here.",
+  "addProduct": "Add product",
+  "productAdded": "Product added",
+  "productUpdated": "Product updated",
+  "productDeletedOrDisabled": "Product deleted or disabled",
+  "deleteProductMessage": "This action will delete the selected product.",
+  "emptyProductsTitle": "No products",
+  "emptyProductsAdminMessage": "Add the first product to show it in the shop.",
+  "emptyProductsClientMessage": "Available products will appear here.",
+  "requiredName": "Enter the name",
+  "validPriceRequired": "Enter a valid price",
+  "priceCannotBeNegative": "The price cannot be negative",
+  "selectAtLeastOneVariety": "Select at least one variety",
+  "selectAtLeastOneImage": "Select at least one image",
+  "productImageRequired": "Select an image for the product",
+  "varieties": "Varieties",
+  "selectionComplete": "Selection complete",
+  "chooseRemainingUnits": "Choose {count}",
+  "@chooseRemainingUnits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "couldNotAddProduct": "Could not add the product",
+  "allProducts": "All",
+  "filterProducts": "Filter products",
+  "openExperienceCart": "Open experience cart",
+  "reservationsTitle": "Reservations ({count})",
+  "@reservationsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyReservationsTitle": "No reservations",
+  "emptyReservationsMessage": "Add an experience to prepare the reservation.",
+  "finishReservation": "Finish reservation",
+  "addReservation": "Add reservation",
+  "reservationAdded": "Reservation added",
+  "noExperienceSlotsAvailable": "There are no dates with enough seats",
+  "confirmReservation": "Confirm reservation",
+  "reservationData": "Reservation details",
+  "contactData": "Contact details",
+  "selectSchedule": "Select schedule",
+  "selectPeople": "Select people",
+  "people": "People",
+  "peopleCount": "{count} people",
+  "@peopleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "date": "Date",
+  "pricePerPerson": "Price per person",
+  "googleMapsLink": "Google Maps link",
+  "googleMapsLocation": "Google Maps location",
+  "openLocationError": "Could not open the location",
+  "scheduledDates": "Scheduled dates",
+  "noDates": "No dates",
+  "durationMinutes": "Duration in minutes",
+  "minPeople": "Min. people",
+  "maxPeople": "Max. people",
+  "addImages": "Add images",
+  "addDate": "Add date",
+  "availableSlots": "Available",
+  "freeSlot": "Free",
+  "occupiedSlot": "Occupied",
+  "maxPeopleMustBeAtLeastMin": "Maximum people must be equal to or greater than the minimum",
+  "imageCarousel": "Image carousel",
+  "noImages": "No images",
+  "visitDates": "Visit dates",
+  "selectShift": "Select a slot",
+  "shiftCount": "{count} slots",
+  "@shiftCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "invalidDurationRequired": "Enter a valid duration",
+  "durationMustBePositive": "The duration must be greater than 0",
+  "invalidValue": "Invalid value",
+  "valueMustBePositive": "Must be greater than 0",
+  "googleMapsLinkRequired": "Enter the Google Maps link",
+  "validGoogleMapsLinkRequired": "Enter a valid Google Maps link",
+  "readOneImageError": "Could not read one of the images",
+  "selectImagesError": "Could not select the images",
+  "validDurationBeforeDates": "Enter a valid duration before adding dates",
+  "noAvailableDates": "There are no available dates",
+  "noAvailableTimesForDay": "There are no available times for that day",
+  "awardCreated": "Award created",
+  "awardUpdated": "Award updated",
+  "awardDeleted": "Award deleted",
+  "enterYear": "Enter the year",
+  "validYearRequired": "Enter a valid year",
+  "awardImagesRequired": "Select both award images",
+  "emptyAwardsClientMessage": "Awards will appear here.",
+  "storyContent": "Content",
+  "addContent": "Add content",
+  "deleteContent": "Delete content",
+  "deleteContentMessage": "This action will delete this gallery item.",
+  "contentUpdated": "Content updated",
+  "contentAdded": "Content added",
+  "contentDeleted": "Content deleted",
+  "noStoryConfigured": "No story configured",
+  "gallerySorted": "Gallery sorted",
+  "needTwoMediaToOrder": "You need at least two items to sort",
+  "corporateGallery": "CORPORATE GALLERY",
+  "orderGallery": "Sort gallery",
+  "positionWithNumber": "Position {position}",
+  "@positionWithNumber": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "order": "Sort",
+  "selectedFileReadError": "Could not read the selected file",
+  "selectedFileError": "Could not select the file",
+  "orderDetailOrderTitle": "Order",
+  "orderDetailReservationTitle": "Reservation",
+  "shippingDetails": "Shipping details",
+  "customers": "Customers",
+  "unnamedCustomer": "Unnamed customer",
+  "notesWithValue": "Notes: {notes}",
+  "@notesWithValue": {
+    "placeholders": {
+      "notes": {
+        "type": "String"
+      }
+    }
+  },
+  "chatbotInputHint": "What would you like to know?",
+  "sendMessage": "Send message",
+  "clear": "Clear",
+  "openDocumentError": "Could not open the document",
+  "chatbotWelcomeTitle": "Welcome to the\nAOVE360 assistant",
+  "chatbotWelcomeMessage": "Ask me for variety sheets,\nvisit and points information,\nor recommendations to choose\nthe right EVOO.",
+  "tryThis": "Try this",
+  "sheets": "Sheets",
+  "recommendations": "Recommendations",
+  "visits": "Visits",
+  "orderShortId": "Order {id}",
+  "@orderShortId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "itemSingular": "item",
+  "itemPlural": "items",
+  "send": "Send",
+  "shipped": "Shipped",
+  "orderMarkedShipped": "Order marked as shipped",
+  "paymentCanceled": "Payment canceled",
+  "paymentConfirmedUpdatingOrder": "Payment confirmed. Updating your order...",
+  "orderCompletedSuccessfully": "Order completed successfully",
+  "ordersCompletedTitle": "COMPLETED ORDERS",
+  "reservedExperiencesTitle": "RESERVED EXPERIENCES",
+  "emptyOrdersTitle": "No orders",
+  "emptyCompletedOrdersText": "There are no completed orders yet.",
+  "emptyPurchasedProductsText": "No purchased products yet",
+  "emptyReservedExperiencesText": "No reserved experiences yet",
+  "historyProductSingular": "product",
+  "historyProductPlural": "products",
+  "historyReservationSingular": "reservation",
+  "historyReservationPlural": "reservations",
+  "historyOrderDate": "Order {date}",
+  "@historyOrderDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "historyReservationDate": "Reservation {date}",
+  "@historyReservationDate": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deletedProductFallback": "Deleted product",
+  "deletedExperienceFallback": "Deleted experience",
+  "emptyDashboardExperiencesTitle": "No experiences",
+  "emptyCompletedExperiencesText": "There are no completed experience reservations yet.",
+  "reservationShortId": "Reservation {id}",
+  "@reservationShortId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "shiftTime": "Slot {time}",
+  "@shiftTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "personSingular": "person",
+  "personPlural": "people",
+  "clientSingular": "client",
+  "clientPlural": "clients",
+  "operationNotAllowed": "Action not allowed",
+  "profileUnavailable": "Profile unavailable",
+  "loadingDataError": "Error loading data",
+  "shopLoadingError": "Error loading shop",
+  "appBootstrapError": "Could not start the app",
+  "notAuthenticated": "No authenticated user",
+  "noPendingVerificationEmail": "No pending verification email",
+  "emailAlreadyRegistered": "This email is already registered",
+  "createUserError": "Could not create the user",
+  "registrationError": "Could not complete registration",
+  "invalidCredentials": "Incorrect credentials",
+  "loginError": "Could not log in",
+  "googleLoginError": "Could not log in with Google",
+  "resendEmailError": "Could not resend the email",
+  "passwordResetEmailError": "Could not send the recovery email",
+  "passwordResetEmailRequired": "Enter your email to send the recovery link",
+  "passwordResetEmailSent": "We sent you an email to change your password",
+  "updatePasswordError": "Could not update the password",
+  "logoutError": "Could not log out",
+  "emailNotConfirmed": "You must confirm your email before logging in",
+  "verificationLinkExpired": "The verification link has expired. Verify your account from the latest email received.",
+  "recoveryLinkInvalid": "The recovery link is invalid or has expired",
+  "passwordMustBeDifferent": "The new password must be different from the previous one",
+  "waitBeforeRequestingEmail": "Wait one minute before requesting another email",
+  "validEmailRequired": "Enter a valid email",
+  "weakPasswordError": "The password does not meet the security requirements",
+  "connectionError": "Could not connect. Check your connection",
+  "operationFailed": "Could not complete the operation",
+  "operationFailedWithStatus": "Could not complete the operation ({status})",
+  "@operationFailedWithStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "profileLoadError": "Could not load the profile",
+  "settingsLoadError": "Could not load the settings",
+  "settingsSaveError": "Could not save the settings",
+  "loadOrdersError": "Could not load the orders",
+  "markOrderShippedError": "Could not mark the order as shipped",
+  "loadOrderError": "Could not load the order",
+  "loadRecipesError": "Could not load the recipes",
+  "createRecipeError": "Could not create the recipe",
+  "updateRecipeError": "Could not update the recipe",
+  "deleteRecipeError": "Could not delete the recipe",
+  "loadAwardsError": "Could not load the awards",
+  "createAwardError": "Could not create the award",
+  "updateAwardError": "Could not update the award",
+  "deleteAwardError": "Could not delete the award",
+  "loadStoryError": "Could not load the story",
+  "updateContentError": "Could not update the content",
+  "addContentError": "Could not add the content",
+  "uploadFileError": "Could not upload the file",
+  "deleteContentError": "Could not delete the content",
+  "sortGalleryError": "Could not sort the gallery",
+  "loadProductsError": "Could not load the products",
+  "loadExperiencesError": "Could not load the experiences",
+  "loadCartError": "Could not load the cart",
+  "loadExperienceCartError": "Could not load the experience cart",
+  "loadExperienceAvailabilityError": "Could not load experience availability",
+  "loadBonusesError": "Could not load the bonuses",
+  "addProductToCartError": "Could not add the product to the cart",
+  "addExperienceToCartError": "Could not add the experience to the cart",
+  "invalidPeopleCount": "The number of people is not valid",
+  "invalidQuantity": "The quantity is not valid",
+  "updateCartError": "Could not update the cart",
+  "updateExperienceCartError": "Could not update the experience cart",
+  "emptyCartError": "The cart is empty",
+  "finishOrderError": "Could not finish the order",
+  "emptyExperienceCartError": "The experience cart is empty",
+  "startPaymentError": "Could not start the payment",
+  "finishReservationError": "Could not finish the reservation",
+  "noDiscountBonusesAvailable": "You do not have any bonuses available",
+  "createProductError": "Could not create the product",
+  "updateProductError": "Could not update the product",
+  "deleteProductError": "Could not delete the product",
+  "loadCreatedExperienceError": "Could not load the created experience",
+  "createExperienceError": "Could not create the experience",
+  "loadExperienceError": "Could not load the experience",
+  "updateExperienceError": "Could not update the experience",
+  "deleteExperienceError": "Could not delete the experience",
+  "productUnavailable": "Product unavailable",
+  "selectValidDate": "Select a valid date",
+  "slotNoLongerReservable": "That slot can no longer be booked",
+  "notEnoughSeatsForDate": "There are not enough seats left for that date",
+  "validateCartAvailabilityError": "Could not validate cart availability",
+  "selectImageRequired": "Select an image",
+  "emptyNameError": "The name cannot be empty",
+  "emptyDescriptionError": "The description cannot be empty",
+  "emptyTypeError": "The type cannot be empty",
+  "validProductTypeRequired": "Select a valid product type",
+  "invalidPriceError": "The price is not valid",
+  "configurationSlotsRequired": "Enter how many units are configured",
+  "addAtLeastOneVariety": "Add at least one variety",
+  "availableVarietiesOnly": "Select only available varieties",
+  "emptyGoogleMapsLinkError": "The Google Maps link cannot be empty",
+  "invalidDurationError": "The duration is not valid",
+  "invalidMinPeopleError": "The minimum number of people is not valid",
+  "duplicateDatesError": "There are duplicate dates",
+  "overlappingDatesError": "There are overlapping dates",
+  "misconfiguredProductError": "The product is not configured correctly",
+  "selectExactUnits": "Select exactly {count} units",
+  "@selectExactUnits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minimumReservationPeople": "The minimum reservation is {count} people",
+  "@minimumReservationPeople": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "onlyRemainingSeats": "Only {count} seats are left for that date",
+  "@onlyRemainingSeats": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyTitleError": "The title cannot be empty",
+  "emptyOilRecommendationError": "The oil recommendation cannot be empty",
+  "emptyIngredientsError": "Ingredients cannot be empty",
+  "emptyPreparationError": "Preparation cannot be empty",
+  "loadChatbotResponsesError": "Could not load assistant responses",
+  "chatbotResponseError": "Could not get an assistant response",
+  "emptyContentError": "The content cannot be empty",
+  "emptyUrlError": "The URL cannot be empty",
+  "emptyFileError": "The file is empty",
+  "galleryChangedRetry": "The gallery has changed. Try again",
+  "paymentGatewayWithStatusError": "Could not start the payment gateway ({status})",
+  "@paymentGatewayWithStatusError": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "oneVariety": "One variety",
+  "cartProductUnavailable": "\"{productName}\" is no longer available. Remove it from the cart to continue.",
+  "@cartProductUnavailable": {
+    "placeholders": {
+      "productName": {
+        "type": "String"
+      }
+    }
+  },
+  "cartVarietyUnavailable": "\"{varietyName}\" is no longer available in \"{productName}\". Remove that product from the cart to continue.",
+  "@cartVarietyUnavailable": {
+    "placeholders": {
+      "varietyName": {
+        "type": "String"
+      },
+      "productName": {
+        "type": "String"
+      }
+    }
+  }
+}

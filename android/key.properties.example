@@ -1,0 +1,4 @@
+storePassword=change-me
+keyPassword=change-me
+keyAlias=aove360
+storeFile=app/aove360-release.jks

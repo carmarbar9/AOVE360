@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10130f">
+  <title>AOVE360 - Descargar APK</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #f7f4ec;
+      --muted: #c9c3b6;
+      --primary: #847450;
+      --primary-light: #b8aa82;
+      --primary-dark: #4f4938;
+      --primary-glow: rgba(132, 116, 80, 0.45);
+      --olive: #9bb53d;
+      --olive-dark: #637619;
+      --gold: #d8b15f;
+      --paper: #fff8eb;
+      --line: rgba(255, 248, 235, 0.16);
+      --panel: rgba(20, 24, 18, 0.84);
+      --shadow: 0 28px 90px rgba(0, 0, 0, 0.46);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: #10130f;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        linear-gradient(120deg, rgba(16, 19, 15, 0.92), rgba(16, 19, 15, 0.66)),
+        url("assets/background-bottle-collage.png") center top / 1160px auto repeat fixed;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(rgba(255, 248, 235, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 248, 235, 0.03) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent 74%);
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      padding: 28px clamp(18px, 4vw, 64px);
+    }
+
+    header,
+    footer {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: var(--paper);
+      box-shadow: 0 12px 34px rgba(0, 0, 0, 0.26);
+    }
+
+    .brand span {
+      font-size: 18px;
+      white-space: nowrap;
+    }
+
+    .release-pill {
+      border: 1px solid rgba(184, 170, 130, 0.28);
+      border-radius: 999px;
+      padding: 9px 13px;
+      color: var(--muted);
+      background:
+        linear-gradient(135deg, rgba(132, 116, 80, 0.18), rgba(8, 10, 8, 0.48)),
+        rgba(8, 10, 8, 0.45);
+      backdrop-filter: blur(10px);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    main {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(300px, 0.72fr);
+      align-items: center;
+      gap: clamp(28px, 5vw, 72px);
+      padding: clamp(54px, 9vw, 112px) 0 48px;
+    }
+
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 720px;
+      font-size: clamp(48px, 8vw, 102px);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 640px;
+      margin: 24px 0 0;
+      color: var(--muted);
+      font-size: clamp(18px, 2.1vw, 24px);
+      line-height: 1.5;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .download {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      padding: 0 24px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 248, 235, 0.16);
+      background:
+        linear-gradient(180deg, rgba(255, 248, 235, 0.24), transparent 44%),
+        linear-gradient(135deg, var(--primary-light) 0%, var(--primary) 48%, var(--primary-dark) 100%);
+      color: var(--paper);
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 900;
+      text-shadow: 0 1px 1px rgba(0, 0, 0, 0.34);
+      box-shadow:
+        0 18px 48px var(--primary-glow),
+        0 0 0 1px rgba(132, 116, 80, 0.18),
+        inset 0 1px 0 rgba(255, 248, 235, 0.28);
+      overflow: hidden;
+      isolation: isolate;
+      transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+    }
+
+    .download::before {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      border-radius: 7px;
+      background: linear-gradient(110deg, transparent 12%, rgba(255, 248, 235, 0.22) 42%, transparent 66%);
+      transform: translateX(-68%);
+      transition: transform 420ms ease;
+      z-index: -1;
+    }
+
+    .download:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+      box-shadow:
+        0 24px 62px rgba(132, 116, 80, 0.58),
+        0 0 0 1px rgba(184, 170, 130, 0.28),
+        inset 0 1px 0 rgba(255, 248, 235, 0.34);
+    }
+
+    .download:hover::before {
+      transform: translateX(68%);
+    }
+
+    .download:focus-visible {
+      outline: 3px solid rgba(247, 244, 236, 0.9);
+      outline-offset: 4px;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+      overflow: hidden;
+    }
+
+    .phone {
+      position: relative;
+      min-height: 560px;
+      padding: 26px;
+      display: grid;
+      align-content: space-between;
+      background:
+        linear-gradient(160deg, rgba(255, 248, 235, 0.12), transparent 38%),
+        linear-gradient(180deg, rgba(8, 10, 8, 0.08), rgba(8, 10, 8, 0.46));
+    }
+
+    .phone-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .status-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .status-dots span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--primary);
+      box-shadow: 0 0 0 4px rgba(132, 116, 80, 0.18), 0 0 18px rgba(184, 170, 130, 0.55);
+    }
+
+    .app-card {
+      margin-top: 38px;
+      border: 1px solid rgba(255, 248, 235, 0.13);
+      border-radius: 8px;
+      padding: 24px;
+      background: rgba(255, 248, 235, 0.08);
+    }
+
+    .app-card img {
+      width: 74px;
+      height: 74px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: var(--paper);
+      margin-bottom: 18px;
+    }
+
+    .app-card h2 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0;
+    }
+
+    .app-card p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .checks {
+      display: grid;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .check {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      font-size: 15px;
+    }
+
+    .check::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 5px rgba(216, 177, 95, 0.12);
+    }
+
+    .install {
+      border-top: 1px solid var(--line);
+      padding: 22px 26px 26px;
+      background: rgba(8, 10, 8, 0.28);
+    }
+
+    .install h2 {
+      margin: 0 0 14px;
+      font-size: 18px;
+    }
+
+    ol {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    footer {
+      padding: 0 0 28px;
+      color: rgba(247, 244, 236, 0.68);
+      font-size: 13px;
+    }
+
+    @media (max-width: 840px) {
+      body {
+        background:
+          linear-gradient(180deg, rgba(16, 19, 15, 0.78), rgba(16, 19, 15, 0.68)),
+          url("assets/background-bottle-collage.png") center top / 820px auto repeat scroll,
+          #10130f;
+      }
+
+      .page {
+        padding: 20px;
+      }
+
+      header {
+        align-items: flex-start;
+      }
+
+      .release-pill {
+        font-size: 13px;
+      }
+
+      main {
+        grid-template-columns: 1fr;
+        padding-top: 54px;
+      }
+
+      .phone {
+        min-height: auto;
+      }
+
+      .panel {
+        order: 2;
+      }
+    }
+
+    @media (max-width: 520px) {
+      header {
+        flex-direction: column;
+      }
+
+      h1 {
+        font-size: 48px;
+      }
+
+      .actions {
+        align-items: stretch;
+      }
+
+      .download {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">
+        <img src="assets/app_icon_black.png" alt="AOVE360">
+        <span>AOVE360</span>
+      </div>
+      <div class="release-pill">Android APK &middot; v1.0.3</div>
+    </header>
+
+    <main>
+      <section>
+        <p class="eyebrow">Aceites Mart&iacute;n de Prado</p>
+        <h1>Descarga AOVE360</h1>
+        <p class="lead">
+          La aplicaci&oacute;n Android para descubrir nuestros aceites, comprar productos, reservar experiencias y acceder al contenido de la academia.
+        </p>
+        <div class="actions">
+          <a
+            class="download"
+            href="./AOVE360-v1.0.3.apk"
+            download="AOVE360-v1.0.3.apk"
+            type="application/vnd.android.package-archive"
+          >
+            Descargar APK
+          </a>
+          <span class="meta">61 MB &middot; Android &middot; archivo directo</span>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="Informacion de la aplicacion">
+        <div class="phone">
+          <div class="phone-top">
+            <span>AOVE360 App</span>
+            <div class="status-dots" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="app-card">
+            <img src="assets/app_icon_black.png" alt="">
+            <h2>AOVE360</h2>
+            <p>Tienda, experiencias, academia, chatbot y perfil de usuario en una sola app.</p>
+            <div class="checks">
+              <div class="check">APK firmada para instalaci&oacute;n Android</div>
+              <div class="check">Descarga directa del archivo APK</div>
+              <div class="check">Proyecto final TFG</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="install">
+          <h2>Instalaci&oacute;n</h2>
+          <ol>
+            <li>Descarga el archivo APK en tu m&oacute;vil Android.</li>
+            <li>Abre el archivo descargado.</li>
+            <li>Permite la instalaci&oacute;n si Android lo solicita.</li>
+          </ol>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      AOVE360 &middot; APK servida directamente para entrega y pruebas.
+    </footer>
+  </div>
+</body>
+</html>
